@@ -269,55 +269,22 @@ para incluir os campos sanitizados correspondentes.
 
 ## 8. Evidências para o portfólio
 
-A atividade pede evidências visuais de que a dashboard está funcionando.
-Inclua neste README capturas de tela reais da sua execução. As imagens
-abaixo são espaços reservados: substitua os caminhos pelos arquivos de
-captura que você adicionar ao repositório.
-
 ### Visão geral da dashboard
 
 ![Captura da dashboard completa](docs/dashboard-visao-geral.png)
-
-*Substitua por um print real mostrando os KPIs, gráficos e filtros.*
 
 ### Exemplo de filtro aplicado
 
 ![Captura da dashboard com filtro
 aplicado](docs/dashboard-filtro-aplicado.png)
 
-*Substitua por um print real com um filtro selecionado e os indicadores
-atualizados.*
-
 ### Upload da planilha
 
 ![Captura da área de upload](docs/dashboard-upload.png)
 
-*Substitua por um print real mostrando a área de upload e, se possível,
-a confirmação de leitura da planilha.*
-
-> **Dica:** tire as capturas com a dashboard aberta no navegador após
-> carregar a planilha. Para o exemplo de filtro, escolha um modelo ou
-> estado, deixe o filtro visível e capture os KPIs já atualizados. Não
-> use imagens ilustrativas como se fossem evidências de execução.
-
-## 9. Publicação no GitHub Pages
-
-Para publicar a dashboard:
-
-1.  Crie um repositório público no GitHub.
-2.  Salve o arquivo da dashboard com o nome `index.html` na raiz do
-    repositório.
-3.  Adicione este `README.md` e, quando disponíveis, as capturas na
-    pasta `docs/`.
-4.  Acesse **Settings → Pages**.
-5.  Em **Build and deployment**, escolha a publicação a partir da branch
-    principal e da pasta raiz (`/root`).
-6.  Salve e aguarde o GitHub Pages disponibilizar o endereço público.
-7.  Inclua abaixo os links do seu projeto.
-
 -   **Dashboard publicada:** `https://pablo-rafael.github.io/dashboard_porsche_dio/`
 
-## 10. Aprendizados
+## 9. Aprendizados
 
 O principal aprendizado foi transformar perguntas de negócio em
 indicadores e visualizações que se complementam. A análise não termina
