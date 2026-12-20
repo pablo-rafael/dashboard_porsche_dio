@@ -315,8 +315,7 @@ Para publicar a dashboard:
 6.  Salve e aguarde o GitHub Pages disponibilizar o endereço público.
 7.  Inclua abaixo os links do seu projeto.
 
--   **Repositório:** `INSIRA_AQUI_A_URL_DO_REPOSITORIO`
--   **Dashboard publicada:** `INSIRA_AQUI_A_URL_DO_GITHUB_PAGES`
+-   **Dashboard publicada:** `https://pablo-rafael.github.io/dashboard_porsche_dio/`
 
 ## 10. Aprendizados
 
